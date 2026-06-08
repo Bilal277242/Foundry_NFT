@@ -1,0 +1,15 @@
+{
+    "name": "PIA",
+    "description": "A B777(heavy) of the Pakistan Internation Airlines",
+    "image": "ipfs://QmdZoV8jFWbJkCZYdyepUqx5FozBFdD8svLbUx2VwWqtXK",
+    "attributes": [
+        {
+            "trait_type": "color",
+            "value": "white"
+        },
+        {
+            "trait_type": "catogory",
+            "value": "heavy"
+        }
+    ]
+}
